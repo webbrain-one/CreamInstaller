@@ -1,6 +1,8 @@
+
+
 加载缓慢是因为调用了steamdb的api,GPW有时候会墙,这种情况建议挂梯子,或者继续等待。
 
-CreamInstalle official:https://github.com/pointfeev/CreamInstaller
+CreamInstaller official: https://github.com/pointfeev/CreamInstaller
 
 ### CreamInstaller：一个DLC解锁器。
 ![previewimg](https://i.imgur.com/BxGU99q.png)
